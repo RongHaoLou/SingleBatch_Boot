@@ -18,7 +18,7 @@
     <properties>
         <java.version>1.8</java.version>
         <!-- sqlserver驱动包版本 -->
-        <sqlserver.version>7.0.0.jre8</sqlserver.version>
+        <sqlserver.version>11.1.0.jre8-preview</sqlserver.version>
         <!-- 阿里druid连接池版本 -->
         <druid.version>1.0.29</druid.version>
         <!-- mybatis版本 -->
@@ -140,7 +140,7 @@
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>7.0.0.jre8</version>
+            <version>11.1.0.jre8-preview</version>
         </dependency>
         <!-- 加密工具组件 -->
         <!-- https://mvnrepository.com/artifact/org.apache.directory.studio/org.apache.commons.codec -->
@@ -197,7 +197,7 @@
                 <dependency>
                     <groupId>com.microsoft.sqlserver</groupId>
                     <artifactId>mssql-jdbc</artifactId>
-                    <version>7.0.0.jre8</version>
+                    <version>11.1.0.jre8-preview</version>
                 </dependency>
             </dependencies>
         </plugin>
